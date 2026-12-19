@@ -24,7 +24,7 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "build": "node init && tsup src/index.ts --format cjs,esm --dts --clean",
     "manifest:generate": "node scripts/generate-manifest.mjs",
     "manifest:verify": "node scripts/verify-manifest.mjs",
     "check:compatibility": "node scripts/check-compatibility.mjs",
